@@ -1,24 +1,25 @@
 class Solution {
     public int maxFrequency(int[] arr, int k) {
+        long sum=0;
         int l=0;
         int r=0;
-        int n=arr.length;
+        int max=1;
         Arrays.sort(arr);
-        long total=0;
-        long max=1;
         while(r<arr.length){
-            total+=arr[r];
-            if(total+k>=(long)arr[r]*(r-l+1)){
-                max=Math.max(max,r-l+1);
+            int len=r-l+1;
+            if(sum+arr[r]+k>=(long)arr[r]*len){
+                sum+=arr[r];
+                max=Math.max(max,len);
+                r++;
             }
             else{
-                total-=arr[l];
+                sum-=arr[l];
                 l++;
             }
-            r++;
+           
 
         }
-        return (int)max;
+        return max;
         
     }
 }
