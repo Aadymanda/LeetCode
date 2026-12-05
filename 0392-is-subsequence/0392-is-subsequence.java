@@ -14,7 +14,7 @@ class Solution {
                 return true;
             }
         }
-        return j==s.length();
+        return false;
         
     }
 }
