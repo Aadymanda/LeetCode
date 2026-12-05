@@ -1,13 +1,16 @@
 class Solution {
-    private int[] dp;
+    private int dp[];
     public int climbStairs(int n) {
-        if(dp==null)dp=new int[n+1];
-        if(n==0)return 1;
-        if(n==1)return 1;
-        if(dp[n]!=0){
-            return dp[n];
+        if(dp==null){
+            dp=new int[n];
         }
-        return dp[n]=climbStairs(n-1)+climbStairs(n-2);
+        dp[0]=1;
+        if(n==1)return dp[0];
+        dp[1]=2;
+        for(int i=2;i<n;i++){
+            dp[i]=dp[i-1]+dp[i-2];
+        }
+        return dp[n-1];
         
     }
 }
