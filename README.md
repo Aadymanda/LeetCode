@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Aadymanda/LeetCode/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/Aadymanda/LeetCode/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/Aadymanda/LeetCode/tree/master/0836-rectangle-overlap) |
+| [1025-divisor-game](https://github.com/Aadymanda/LeetCode/tree/master/1025-divisor-game) |
 | [1903-largest-odd-number-in-string](https://github.com/Aadymanda/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Aadymanda/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/Aadymanda/LeetCode/tree/master/3360-stone-removal-game) |
@@ -346,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Aadymanda/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/Aadymanda/LeetCode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Aadymanda/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
+| [1025-divisor-game](https://github.com/Aadymanda/LeetCode/tree/master/1025-divisor-game) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -512,4 +514,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/Aadymanda/LeetCode/tree/master/0338-counting-bits) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Aadymanda/LeetCode/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Aadymanda/LeetCode/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Aadymanda/LeetCode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
