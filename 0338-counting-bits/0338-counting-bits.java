@@ -1,17 +1,16 @@
 class Solution {
     public int[] countBits(int n) {
-        int arr[]=new int[n+1];
-        for(int i=0;i<=n;i++){
-            int bit=0;
-            int mask=1;
-            for(int j=0;j<32;j++){
-                if((mask&i)!=0){
-                    bit++;
-                }
-                mask<<=1;
+        int[] dp = new int[n + 1];
+        int sub = 1;
+
+        for (int i = 1; i <= n; i++) {
+            if (sub * 2 == i) {
+                sub = i;
             }
-            arr[i]=bit;
+
+            dp[i] = dp[i - sub] + 1;
         }
-        return arr;
+
+        return dp;        
     }
 }
