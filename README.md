@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Aadymanda/LeetCode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Aadymanda/LeetCode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Aadymanda/LeetCode/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/Aadymanda/LeetCode/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/Aadymanda/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Aadymanda/LeetCode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Aadymanda/LeetCode/tree/master/0189-rotate-array) |
@@ -337,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Aadymanda/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/Aadymanda/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Aadymanda/LeetCode/tree/master/0045-jump-game-ii) |
+| [0062-unique-paths](https://github.com/Aadymanda/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Aadymanda/LeetCode/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/Aadymanda/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aadymanda/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -535,4 +537,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/Aadymanda/LeetCode/tree/master/1025-divisor-game) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Aadymanda/LeetCode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
