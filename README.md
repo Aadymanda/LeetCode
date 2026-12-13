@@ -352,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/Aadymanda/LeetCode/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Aadymanda/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1668-maximum-repeating-substring](https://github.com/Aadymanda/LeetCode/tree/master/1668-maximum-repeating-substring) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Aadymanda/LeetCode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -474,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/Aadymanda/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Aadymanda/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Aadymanda/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Aadymanda/LeetCode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## String Matching
 |  |
 | ------- |
@@ -520,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/Aadymanda/LeetCode/tree/master/0338-counting-bits) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Aadymanda/LeetCode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Brainteaser
 |  |
 | ------- |
