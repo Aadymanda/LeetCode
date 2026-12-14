@@ -36,7 +36,7 @@ class Solution {
         int notPick = solve(idx - 1, arr, amount, dp);
 
         int pick = INF;
-        if (arr[idx] > 0 && arr[idx] <= amount) {
+        if (arr[idx] <= amount) {
             pick = 1 + solve(idx, arr, amount - arr[idx], dp);
         }
 
