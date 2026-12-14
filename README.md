@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Aadymanda/LeetCode/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aadymanda/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/Aadymanda/LeetCode/tree/master/0304-range-sum-query-2d-immutable) |
+| [0322-coin-change](https://github.com/Aadymanda/LeetCode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Aadymanda/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0410-split-array-largest-sum](https://github.com/Aadymanda/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Aadymanda/LeetCode/tree/master/0416-partition-equal-subset-sum) |
@@ -363,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Aadymanda/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Aadymanda/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Aadymanda/LeetCode/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/Aadymanda/LeetCode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/Aadymanda/LeetCode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Aadymanda/LeetCode/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Aadymanda/LeetCode/tree/master/0410-split-array-largest-sum) |
@@ -479,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Aadymanda/LeetCode/tree/master/0100-same-tree) |
+| [0322-coin-change](https://github.com/Aadymanda/LeetCode/tree/master/0322-coin-change) |
 ## Binary Tree
 |  |
 | ------- |
@@ -565,9 +568,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Aadymanda/LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Aadymanda/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Aadymanda/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Aadymanda/LeetCode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
