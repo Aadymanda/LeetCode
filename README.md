@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Aadymanda/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Aadymanda/LeetCode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Aadymanda/LeetCode/tree/master/0189-rotate-array) |
+| [0279-perfect-squares](https://github.com/Aadymanda/LeetCode/tree/master/0279-perfect-squares) |
 | [0441-arranging-coins](https://github.com/Aadymanda/LeetCode/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/Aadymanda/LeetCode/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/Aadymanda/LeetCode/tree/master/0836-rectangle-overlap) |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Aadymanda/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Aadymanda/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Aadymanda/LeetCode/tree/master/0213-house-robber-ii) |
+| [0279-perfect-squares](https://github.com/Aadymanda/LeetCode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Aadymanda/LeetCode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/Aadymanda/LeetCode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Aadymanda/LeetCode/tree/master/0392-is-subsequence) |
@@ -485,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Aadymanda/LeetCode/tree/master/0100-same-tree) |
+| [0279-perfect-squares](https://github.com/Aadymanda/LeetCode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Aadymanda/LeetCode/tree/master/0322-coin-change) |
 ## Binary Tree
 |  |
@@ -572,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/Aadymanda/LeetCode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Aadymanda/LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Aadymanda/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Aadymanda/LeetCode/tree/master/0494-target-sum) |
@@ -584,6 +588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Complete Knapsack
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/Aadymanda/LeetCode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Aadymanda/LeetCode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Aadymanda/LeetCode/tree/master/0518-coin-change-ii) |
 ## Backtracking
