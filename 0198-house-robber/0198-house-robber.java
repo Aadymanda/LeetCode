@@ -1,18 +1,26 @@
 class Solution {
-    private int dp[];
     public int rob(int[] arr) {
         int n=arr.length;
-        if(dp==null){
-            dp=new int[n];
+        int dp[]=new int[n];
+         Arrays.fill(dp, -1);
+        if(n==1){
+            return arr[0];
         }
-        dp[0]=arr[0];
-        if(n==1)return arr[0];
-        dp[1]=Math.max(arr[0],arr[1]);
-        for(int i=2;i<n;i++){
-            dp[i]=Math.max(arr[i]+dp[i-2],dp[i-1]);
-        }
-        return dp[n-1];
-
+        return solve(n-1,arr,dp);
         
+    }
+    public int solve(int i,int arr[],int dp[]){
+        if(i<0)return 0;
+        if(i==0){
+            return arr[i];
+        }
+        if(dp[i]!=-1){
+            return dp[i];
+        }
+       
+
+        int pick=arr[i]+solve(i-2,arr,dp);
+        int notpick=solve(i-1,arr,dp);
+        return dp[i]=Math.max(pick,notpick);
     }
 }
